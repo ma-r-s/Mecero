@@ -1,0 +1,198 @@
+{
+  "main": {
+    "id": "1349ba12b19d6f6e",
+    "type": "split",
+    "children": [
+      {
+        "id": "6bdb509f54e6265a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "eb4879dbc1e9af68",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00_Meta/Pre_Development_Checklist.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Pre_Development_Checklist"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "958baf53747bac87",
+    "type": "split",
+    "children": [
+      {
+        "id": "0a10649e662f9883",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8de51a2bf9336533",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8f4ea97887335dfe",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "272b0d38f69e0143",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "54d29712b4864976",
+    "type": "split",
+    "children": [
+      {
+        "id": "825dae07d3f226bc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "04ccdfb28e20a466",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "00_Meta/Pre_Development_Checklist.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Pre_Development_Checklist"
+            }
+          },
+          {
+            "id": "e86e22a8dc5d9c4a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "00_Meta/Pre_Development_Checklist.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Pre_Development_Checklist"
+            }
+          },
+          {
+            "id": "a533a0f943846a5d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "06e3d2c2b1ed71ce",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "06ec8d9eae12c8b1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "00_Meta/Pre_Development_Checklist.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Pre_Development_Checklist"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "eb4879dbc1e9af68",
+  "lastOpenFiles": [
+    "00_Meta/Developer_Hiring_Guide.md",
+    "00_Meta/AI_Instructions.md",
+    "10_Growth_and_Business/Interview_Guide.md",
+    "10_Growth_and_Business/Founder_Readiness_Pack.md",
+    "20_Product_Design/PRD_MVP_TableService.md",
+    "30_Technical_Specs/Technical_Decisions.md",
+    "30_Technical_Specs/Security_Considerations.md",
+    "30_Technical_Specs/Data_Model.md",
+    "40_Project_Management/Tasks.md"
+  ]
+}
