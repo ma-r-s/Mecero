@@ -20,6 +20,8 @@
 - [Figma](https://figma.com) - Design tool
 - [Realtime Colors](https://realtimecolors.com/) - Preview brand colors in UI
 
+**Definir un logo, verificar que funcione para todos tamaños de pantallas, version favicon, con nombre y banner**
+
 ---
 
 ### 1.2. Color Palette
@@ -35,6 +37,10 @@
 - [shadcn Themes](https://ui.shadcn.com/themes) - Preview colors in real components
 - [Realtime Colors](https://realtimecolors.com/) - See colors applied to a real page
 
+**Revisen los componentes de shadcn, miren como están compuestos y definan sus colores y como quieren que se vean, definan la identidad visual de su marca aquí:**
+https://tweakcn.com
+**Entiendan bien que es un primary, secondary, warning, etc**
+
 ---
 
 ### 1.3. Typography
@@ -48,6 +54,8 @@
 - [Google Fonts](https://fonts.google.com/) - Free, web-optimized fonts
 - [Fontpair](https://fontpair.co/) - Font pairing suggestions
 
+**2 fuentes, una para titulos y una legible, revisen google fonts** 
+
 ---
 
 ### 1.4. Iconography Style
@@ -60,6 +68,8 @@
 - [Lucide](https://lucide.dev/) - Default for shadcn
 - [Heroicons](https://heroicons.com/) - Tailwind-native
 - [Phosphor](https://phosphoricons.com/) - Flexible weights
+
+**lucide está bien, miren si necesitan iconos adicionales*8
 
 ---
 
@@ -77,6 +87,8 @@
 - [Whimsical](https://whimsical.com/) - Quick flow diagrams
 - [Miro](https://miro.com/) - Collaborative whiteboard
 
+**Revisen y entiendan todos los diagramas de la documentacion, hagan las correcciones necesarias (pueden usar chatgpt or mermaid diagrams en internet para modificarlos), preguntenme si no entienden un diagrama**
+
 ---
 
 ### 2.2. Wireframes / Mockups
@@ -90,6 +102,8 @@
 - [Figma](https://figma.com) - Industry standard
 - [shadcn Blocks](https://ui.shadcn.com/blocks) - Pre-built UI patterns
 - [V0.dev](https://v0.dev/) - AI-generated UI components
+
+**Wireframes = baja fidelidad, el Figma que hicieron está bien pero va muy a fondo y tiene muchos detalles que no hacen parte del MVP, mantenganlo tan simple como sea posible que aun se cumpla los requisitos obligatorios del negocio. La identidad de usuario generica del figma actual les hace perder valor y pierden consistencia** 
 
 ---
 
@@ -105,6 +119,8 @@
 - [shadcn Docs](https://ui.shadcn.com/) - Component library
 - [Storybook](https://storybook.js.org/) - Document components (dev will set up)
 
+**Lo de arriba cumple esto, revisen bien los componentes de shadcn que creen que van a usar (link justo arriba)**
+
 ---
 
 ## 3. BUSINESS DECISIONS
@@ -115,6 +131,8 @@
 - [ ] **B2B Fee per Order** (e.g., $2,000 COP) — Ledger calculations
 - [ ] **Monthly Cap** (e.g., $350,000 COP) — Billing engine logic
 - [ ] **High Bill Alert Threshold** (e.g., $200,000 COP) — Waiter alert trigger
+
+**Tengan un excel con cuentas tentativas del negocio, costos operativos vs ingresos vs cantidad de clientes requeridos para que sea viable, preguntenle a IA como montar las finanzas tentativas de la empresa**
 
 ---
 
@@ -129,12 +147,16 @@
 - [Termly](https://termly.io/) - Policy generators (adapt for Colombia)
 - Consult a Colombian lawyer for compliance
 
+**Dependiendo de como van a funcionar los pagos pueden ahorrar o perder mucho en impuestos, ej: Son *Gran Contribuyente?***
+
 ---
 
 ### 3.3. Receipt/Invoice Templates
 
 - [ ] **Digital Receipt** (Email HTML template) — Sent after payment
 - [ ] **Electronic Invoice Layout** — DIAN compliance (Colombia)
+
+**Esta poco claro si si van a imprimir algo o no, si si como se veria lo que imprimen?**
 
 ---
 
@@ -152,6 +174,8 @@
 - Create a spreadsheet with all strings
 - [UX Writing Hub](https://uxwritinghub.com/) - Best practices
 
+**Usar el lenguage correcto, esto es un error en el figma**
+
 ---
 
 ### 4.2. Email Templates
@@ -159,6 +183,8 @@
 - [ ] **Receipt Email** — Post-payment
 - [ ] **Staff Invite Email** — Manager creates waiter
 - [ ] **Password Reset Email** — Auth flow
+
+**Van a necesitar correos para autenticacion/OTP/etc, esto como se ve?**
 
 ---
 
@@ -172,12 +198,16 @@
 - [ ] **Email Service** (Resend, SendGrid) — Transactional emails
 - [ ] **Domain** (e.g., mecero.co) — Production URL
 
+**Cada uno de los puntos mencionados aquí es un costo que tienen, necesitan DB, depliegue, portal de pagos, proveedor de correos y un dominio, hagan costos totales de esto tentativos anuales**
+
 ---
 
 ### 5.2. Environment Setup
 
 - [ ] **Git Repository** (GitHub, GitLab) — Code ownership from Day 1
 - [ ] **Environment Variables List** — API keys, secrets
+
+**Creen la organizacion en Github, si van a ser los dueños del codigo tienen que pedirle al equipo de desarrollo que se unan a su organizacion o pueden perder rapidamente el control del desarrollo**
 
 ---
 
@@ -189,6 +219,8 @@
 - [ ] **Menu Data** (Items, Prices, Categories, Photos) — Seed data for testing
 - [ ] **Table Count & Layout** — QR generation
 
+**Primeros clientes? Requisitos especificos de estos?
+
 ---
 
 ### 6.2. Support & Training
@@ -196,6 +228,8 @@
 - [ ] **Staff Training Guide** (1-pager) — Onboard waiters quickly
 - [ ] **Manager FAQ** — Self-service answers
 - [ ] **Support Contact** (Email/WhatsApp) — Escalation path
+
+**Informacion para el cliente (restaurante), y soporte, quien soluciona cuando hay un problema?**
 
 ---
 

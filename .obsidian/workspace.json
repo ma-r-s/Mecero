@@ -185,14 +185,16 @@
   },
   "active": "eb4879dbc1e9af68",
   "lastOpenFiles": [
+    "40_Project_Management/Tasks.md",
     "00_Meta/Developer_Hiring_Guide.md",
     "00_Meta/AI_Instructions.md",
-    "10_Growth_and_Business/Interview_Guide.md",
-    "10_Growth_and_Business/Founder_Readiness_Pack.md",
+    "00_Meta/Pre_Development_Checklist.md",
     "20_Product_Design/PRD_MVP_TableService.md",
-    "30_Technical_Specs/Technical_Decisions.md",
-    "30_Technical_Specs/Security_Considerations.md",
     "30_Technical_Specs/Data_Model.md",
-    "40_Project_Management/Tasks.md"
+    "30_Technical_Specs/Security_Considerations.md",
+    "30_Technical_Specs/Technical_Decisions.md",
+    "README.md",
+    "10_Growth_and_Business/Interview_Guide.md",
+    "10_Growth_and_Business/Founder_Readiness_Pack.md"
   ]
 }
