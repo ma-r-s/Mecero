@@ -73,29 +73,6 @@ sequenceDiagram
     A->>W: 🟢 MESA CERRADA / PAGADA
 ```
 
-#### Modelo de Datos Concept
-
-```mermaid
-erDiagram
-    TABLE {
-        string number "Mesa 5"
-        string zone "Terraza"
-    }
-    SESSION {
-        string id
-        string user_device_id
-    }
-    ORDER {
-        string id
-        string status "OPEN/PAID"
-        float total
-    }
-
-    TABLE ||--o{ ORDER : "hosts"
-    SESSION ||--o{ ORDER : "places"
-    ORDER }|--|{ ORDER_ITEM : "contains"
-```
-
 ## 2. USER PERSONAS (Roles)
 
 ### 2.1. El Comensal "Relajado" (B2C)

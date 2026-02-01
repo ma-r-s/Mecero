@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_Meta/Pre_Development_Checklist.md",
+                "file": "20_Product_Design/PRD_MVP_TableService.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Pre_Development_Checklist"
+              "title": "PRD_MVP_TableService"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00_Meta/Pre_Development_Checklist.md",
+                "file": "20_Product_Design/PRD_MVP_TableService.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Pre_Development_Checklist"
+              "title": "Backlinks for PRD_MVP_TableService"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "00_Meta/Pre_Development_Checklist.md",
+                "file": "20_Product_Design/PRD_MVP_TableService.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Pre_Development_Checklist"
+              "title": "Outgoing links from PRD_MVP_TableService"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00_Meta/Pre_Development_Checklist.md",
+                "file": "20_Product_Design/PRD_MVP_TableService.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Pre_Development_Checklist"
+              "title": "Outline of PRD_MVP_TableService"
             }
           }
         ]
@@ -185,11 +185,11 @@
   },
   "active": "eb4879dbc1e9af68",
   "lastOpenFiles": [
-    "40_Project_Management/Tasks.md",
     "00_Meta/Developer_Hiring_Guide.md",
-    "00_Meta/AI_Instructions.md",
     "00_Meta/Pre_Development_Checklist.md",
     "20_Product_Design/PRD_MVP_TableService.md",
+    "00_Meta/AI_Instructions.md",
+    "40_Project_Management/Tasks.md",
     "30_Technical_Specs/Data_Model.md",
     "30_Technical_Specs/Security_Considerations.md",
     "30_Technical_Specs/Technical_Decisions.md",
